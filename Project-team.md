@@ -20,6 +20,6 @@ I am a geodesist with Esri in Redlands, California where I research and help des
 ## Richard Stanaway
 
 <img src="https://github.com/opengeospatial/CRS-Deformation-Models/blob/master/_images/team/richard_stanaway.jpg" width="200" align="right" alt="Richard Stanaway" />
-Location: Melbourne, Australia.  Github id: 
+Location: Melbourne, Australia.  Github id: rstanaway
 
 I am a geodetic consultant specialising in geodetic analysis, reference frame development and geodetic software. I started my surveying career in the Australian Army before completing a surveying degree at the Queensland University of Technology. I was then employed as a mining, exploration and geodetic surveyor in Papua New Guinea (PNG). This work stimulated me to do a research Masters at ANU in geodynamics. Since 2005 I have provided geodetic support to the resource sector and surveying profession in PNG as well as the PNG Government. I have also mentored and supervised surveying students at the PNG University of Technology. I almost about to complete my PhD research at UNSW, developing a schema for time-dependent transformations for use in applied geodesy. I currently chair the IAG working group on time-dependent transformations and am also an active member of the FIG working group on Reference Frames in Practice. I am a Fellow of both the Association of Surveyors of Papua New Guinea and the International Association of Geodesy. I live in Melbourne, Australia with my wife and two daughters.
